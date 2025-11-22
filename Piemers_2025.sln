@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35514.174
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Piemers_2025", "Piemers_2025\Piemers_2025.csproj", "{26DCA83E-7BEA-49B6-BA08-80F3B5C4F25D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Geometry", "Geometry\Geometry.csproj", "{B2687824-4B63-47F3-8BE4-346312D621F8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MAUI_Piemers", "MAUI_Piemers\MAUI_Piemers.csproj", "{6601FFAD-F6CD-2D0A-BB29-E24071B95CE8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lekcija9_2025", "Lekcija9_2025\Lekcija9_2025.csproj", "{B21DC5A0-261C-D5A3-2734-A68D598AB3D6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DBFirst", "DBFirst\DBFirst.csproj", "{D2896EB8-CC15-EBF3-6696-1411676AF459}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SQLiteClasses", "SQLiteClasses\SQLiteClasses.csproj", "{4D7B3FBA-C4C3-4D34-A813-38E04BF1CD18}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CommonClasses", "CommonClasses\CommonClasses.csproj", "{F2B3EBB3-61F6-47B3-956C-684FB2D010B3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{26DCA83E-7BEA-49B6-BA08-80F3B5C4F25D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26DCA83E-7BEA-49B6-BA08-80F3B5C4F25D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26DCA83E-7BEA-49B6-BA08-80F3B5C4F25D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26DCA83E-7BEA-49B6-BA08-80F3B5C4F25D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2687824-4B63-47F3-8BE4-346312D621F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2687824-4B63-47F3-8BE4-346312D621F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2687824-4B63-47F3-8BE4-346312D621F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2687824-4B63-47F3-8BE4-346312D621F8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6601FFAD-F6CD-2D0A-BB29-E24071B95CE8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6601FFAD-F6CD-2D0A-BB29-E24071B95CE8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6601FFAD-F6CD-2D0A-BB29-E24071B95CE8}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{6601FFAD-F6CD-2D0A-BB29-E24071B95CE8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6601FFAD-F6CD-2D0A-BB29-E24071B95CE8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B21DC5A0-261C-D5A3-2734-A68D598AB3D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B21DC5A0-261C-D5A3-2734-A68D598AB3D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B21DC5A0-261C-D5A3-2734-A68D598AB3D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B21DC5A0-261C-D5A3-2734-A68D598AB3D6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D2896EB8-CC15-EBF3-6696-1411676AF459}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D2896EB8-CC15-EBF3-6696-1411676AF459}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D2896EB8-CC15-EBF3-6696-1411676AF459}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D2896EB8-CC15-EBF3-6696-1411676AF459}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4D7B3FBA-C4C3-4D34-A813-38E04BF1CD18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D7B3FBA-C4C3-4D34-A813-38E04BF1CD18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D7B3FBA-C4C3-4D34-A813-38E04BF1CD18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D7B3FBA-C4C3-4D34-A813-38E04BF1CD18}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F2B3EBB3-61F6-47B3-956C-684FB2D010B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2B3EBB3-61F6-47B3-956C-684FB2D010B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2B3EBB3-61F6-47B3-956C-684FB2D010B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2B3EBB3-61F6-47B3-956C-684FB2D010B3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F2B11D09-F952-4329-9D0E-A866DF54B0E7}
+	EndGlobalSection
+EndGlobal
