@@ -16,7 +16,7 @@ namespace MAUI_Piemers
                 });
 
             //Varam lietot to implementāciju, kura patīk
-            //    builder.Services.AddTransient<ViewModel.IRectangleViewModel, ViewModel.RectanglesViewModelLite>();
+          //      builder.Services.AddTransient<ViewModel.IRectangleViewModel, ViewModel.RectanglesViewModelLite>();
             builder.Services.AddTransient<ViewModel.IRectangleViewModel, ViewModel.RectanglesViewModelEF>();
             builder.Services.AddTransient<Views.RectangleView>();
 

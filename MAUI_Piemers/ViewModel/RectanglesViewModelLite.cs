@@ -148,5 +148,13 @@ namespace MAUI_Piemers.ViewModel
             }
         }
 
+        //izvēlēts taisnstūris un sākam viņa labošanu
+        [RelayCommand]
+        private void itemSelectedParam(IRectangle r)
+        {
+            SelectedRectangle = r;
+            itemSelected();
+        }
+
     }
 }
